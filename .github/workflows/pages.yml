@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: Download media package from Google Drive
         run: |
-          curl -L --fail -o media.zip "https://drive.usercontent.google.com/download?id=1Rj0ex697bsa7gZ-34seHT3Id-UZ_6iKP&export=download&confirm=t"
+          curl -L --fail -o media.zip "https://drive.usercontent.google.com/download?id=1HY9cUARvekr7-E95h_b1sSv_YK78WkUB&export=download&confirm=t"
           mkdir -p site
           unzip -q media.zip -d site
           ls site
